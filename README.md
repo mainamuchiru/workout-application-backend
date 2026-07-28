@@ -120,7 +120,7 @@ python -m app.seed
 Start the Flask development server:
 
 ```bash
-python app/app.py
+python run.py
 ```
 
 The API will be available at:
