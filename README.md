@@ -88,5 +88,4 @@ http://127.0.0.1:5555
 If this is your first time running the project, initialize or update the database using Flask-Migrate before starting the application.
 
 ## Author
-
-Created as a Python Flask backend project for a Workout Application.
+Philip Muchiru
